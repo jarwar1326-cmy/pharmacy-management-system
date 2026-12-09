@@ -12,7 +12,7 @@
   $galleryTitle = 'A real look at the product';
   $galleryDescription = 'Our interface brings daily pharmacy work into a single, role-aware application.';
   $screenshots = [
-    ['src' => 'images/dashboard.png', 'alt' => 'Pharmacy software control center displaying sales, stock and expiry indicators', 'title' => 'Dashboard', 'description' => 'The control center brings daily performance and pharmacy alerts into one quick overview.', 'points' => ['Today’s sales and profit indicators', 'Low stock and expiry alerts', 'Charts for revenue and inventory']],
+    ['src' => 'images/dashboard.png?v=2', 'alt' => 'Pharmacy software control center displaying sales, stock and expiry indicators', 'title' => 'Dashboard', 'description' => 'The control center brings daily performance and pharmacy alerts into one quick overview.', 'points' => ['Today’s sales and profit indicators', 'Low stock and expiry alerts', 'Charts for revenue and inventory']],
     ['src' => 'images/settings.png', 'alt' => 'User and access settings with registered user management', 'title' => 'User access settings', 'description' => 'The administration tools help an owner manage staff accounts and keep access aligned with team roles.', 'points' => ['Maintain staff user accounts', 'Assign access levels by role', 'Manage pharmacy branding settings']],
     ['src' => 'images/POS.png', 'alt' => 'Pharmacy billing page showing medicines and current bill', 'title' => 'POS and billing', 'description' => 'A focused checkout screen keeps medicine selection and current bill details visible together.', 'points' => ['Search and select medicines', 'Review items, discounts and totals', 'Capture payment and customer details']],
   ];

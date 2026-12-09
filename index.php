@@ -37,7 +37,7 @@
         </div>
 
         <div class="hero-visual hero-real-shot" id="dashboard" aria-label="Screenshot of the pharmacy dashboard">
-          <img src="images/dashboard.png" alt="Pharmacy dashboard showing sales, stock, expiry and refill alerts">
+          <img src="images/dashboard.png?v=2" alt="Pharmacy dashboard showing sales, stock, expiry and refill alerts">
           <div class="hero-shot-note"><span class="note-check">✓</span><span><strong>One clear control center</strong><small>Sales, stock and alerts at a glance</small></span></div>
         </div>
       </div>
@@ -47,7 +47,7 @@
     $galleryTitle = 'See the real pharmacy workspace';
     $galleryDescription = 'Actual product screenshots show how sales, stock and pharmacy operations come together.';
     $screenshots = [
-      ['src' => 'images/dashboard.png', 'alt' => 'Dashboard with sales and profit cards, expiry alerts and stock charts', 'title' => 'Owner dashboard', 'description' => 'See a live overview of sales, profit, inventory health and important pharmacy alerts from one control center.', 'points' => ['Today’s sales and gross profit summary', 'Low-stock, expiry and refill reminders', 'Revenue and stock analytics charts']],
+      ['src' => 'images/dashboard.png?v=2', 'alt' => 'Dashboard with sales and profit cards, expiry alerts and stock charts', 'title' => 'Owner dashboard', 'description' => 'See a live overview of sales, profit, inventory health and important pharmacy alerts from one control center.', 'points' => ['Today’s sales and gross profit summary', 'Low-stock, expiry and refill reminders', 'Revenue and stock analytics charts']],
       ['src' => 'images/inventory.png', 'alt' => 'Medicine inventory screen with batch and expiry details', 'title' => 'Medicine inventory', 'description' => 'Search your medicine catalog and check the batch, expiry, quantity and selling price for each item.', 'points' => ['Search by medicine, salt, manufacturer or batch', 'Review expiry dates and current stock', 'Add, update and restock medicine records']],
       ['src' => 'images/POS.png', 'alt' => 'Point of sale billing screen with medicine picker and current bill', 'title' => 'Fast counter billing', 'description' => 'Select medicines, review the running bill and capture customer and payment information at the counter.', 'points' => ['Search by brand, formula or manufacturer', 'Apply discounts and view payable totals', 'Record cash, card, EasyPaisa or Udhar']],
     ];

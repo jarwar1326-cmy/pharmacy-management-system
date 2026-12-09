@@ -48,6 +48,7 @@ Whenever a public website page, shared component, visual style, interaction, or 
 - **2026-12-08:** Restyled the shared navigation with a floating rounded sticky header, Trebuchet-based type, pill-shaped links, and a responsive dropdown menu.
 - **2026-12-09:** Sanitized product screenshots to remove personal account details and entered credentials before public GitHub publication.
 - **2026-12-09:** Published the complete public marketing website in the `pharmacy-management-system` GitHub repository.
+- **2026-12-09:** Replaced the dashboard preview with the updated user-provided screenshot, anonymized the account identity, and refreshed image references to avoid stale browser caches.
 
 > The remaining sections below describe the separate pharmacy application represented by the screenshots. Its backend and data files are not included in this public website folder.
 

@@ -48,7 +48,7 @@ Screenshot entries have `src`, `alt`, `title`, and `description`; optionally add
 ## 4. Screenshot and product-preview design
 
 - Use the supplied local screenshots; do not hotlink external product imagery.
-- The home hero uses `images/dashboard.png` as a large product preview beside the hero copy.
+- The home hero uses the anonymized `images/dashboard.png` screenshot as a large product preview beside the hero copy; account labels in published screenshots must not expose personal names.
 - Every public page includes its own relevant screenshot gallery. Keep each screenshot large and place its explanation beside it on desktop, with the image first and text second. Alternate the image/text order for even rows.
 - The gallery description should explain the screen's purpose. Add up to three short benefits using the optional `points` list.
 - Keep screenshots in their original aspect ratio and inside a rounded, lightly tinted frame. On phones, stack the image above its explanation.
